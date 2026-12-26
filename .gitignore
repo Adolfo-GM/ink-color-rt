@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+checkpoints/last.pt
+weights/ink-color-fp16-base.pt
+outputs/
